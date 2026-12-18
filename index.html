@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="习中特刷题，217道选择题，涵盖导论至第十七章，支持解析、错题、收藏与限时模拟考。">
+  <meta name="theme-color" content="#9a2434">
+  <title>习中特刷题</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="bank.js" defer></script>
+  <script src="app.js?v=2" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <button class="brand" data-page="home" aria-label="习中特刷题首页"><span class="brand-logo" aria-hidden="true">习</span><span>习中特刷题</span></button>
+      <nav class="nav" aria-label="主导航">
+        <button data-page="home">首页</button>
+        <button data-page="practice">题库</button>
+        <button data-page="wrong">错题 <span id="wrong-count"></span></button>
+        <button data-page="saved">收藏</button>
+        <button data-page="exam">模拟考</button>
+      </nav>
+      <button class="theme" id="theme" type="button" title="切换显示模式">深色</button>
+    </div>
+  </header>
+  <main id="app" class="shell" tabindex="-1"></main>
+  <p id="announce" class="sr-only" role="status"></p>
+  <footer class="shell foot">
+    <span>练习记录保存在当前浏览器</span>
+    <a href="https://kilimanjaror-06.github.io/XiGai-quiz/" target="_blank" rel="noopener noreferrer">补充题来源</a>
+  </footer>
+  <noscript><p class="shell">请启用 JavaScript 后使用刷题功能。</p></noscript>
+</body>
+</html>
