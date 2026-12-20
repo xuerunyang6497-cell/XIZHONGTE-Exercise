@@ -438,12 +438,7 @@ app.addEventListener("change", event => {
       app.querySelector('input[name="choice"][value="' + control.value + '"]')?.focus();
     } else {
       picked = choices;
-      const q = byId.get(current);
-      if (!q.m && key(choices) === q.a) {
-        control.form.requestSubmit();
-      } else {
-        document.getElementById("submit-answer").disabled = !choices.length;
-      }
+      document.getElementById("submit-answer").disabled = !choices.length;
     }
   }
 });
